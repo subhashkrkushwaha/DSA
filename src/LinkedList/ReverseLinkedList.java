@@ -38,7 +38,6 @@ public class ReverseLinkedList {
         }
      return head;
  }
-
     // Display list
     public void display() {
         Node temp = head;

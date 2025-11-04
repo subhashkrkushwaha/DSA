@@ -4,8 +4,8 @@ import java.util.*;
 
 public class Sets {
     public static void main(String[] args) {
-        //vvi
-        // Unorder data set
+                       //vvi
+                      // Unorder data set
         Set<Integer> s = new HashSet<>();
         s.add(5);
         s.add(10);
@@ -28,6 +28,7 @@ public class Sets {
 //            System.out.print(val+"->");
 //        }
         System.out.println();
+                          //TreeSet
         Set<Integer> s1 = new TreeSet<>();
         s1.add(9);
         s1.add(4);
@@ -38,6 +39,7 @@ public class Sets {
         for(int val: s1){
             System.out.print(val+"->");
         }
+                        //LinkedHashSet
         System.out.println();
         Set<Integer> l = new LinkedHashSet<>();
         l.add(8);

@@ -24,6 +24,7 @@ public class Bits {
      /*   int notBitMask = ~(bitMask);
         int newNumber = notBitMask & n;
         System.out.println(newNumber);*/
+
         //Update Bit
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter set oper o or 1");

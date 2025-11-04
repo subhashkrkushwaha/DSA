@@ -15,13 +15,13 @@ public class BinaryT {
         }
     }
     static class BinaryTree {
-        static  int indx = -1;
+        static  int index = -1;
         public static Node buildTree(int node[]){
-            indx++;
-            if(node[indx] == -1){
+            index++;
+            if(node[index] == -1){
                 return null;
             }
-            Node newNode = new Node(node[indx]);
+            Node newNode = new Node(node[index]);
             newNode.left= buildTree(node);
             newNode.right= buildTree(node);
             return newNode;
@@ -79,7 +79,6 @@ public class BinaryT {
                 System.out.print(currNode.data+" ");
                 if(currNode.left != null){
                     q.add(currNode.left);
-
                 }
                 if(currNode.right != null) {
                     q.add(currNode.right);

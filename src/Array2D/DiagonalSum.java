@@ -25,6 +25,7 @@ public class DiagonalSum {
         return pd+sd;
     }
     public static void main(String[] args) {
+        //Input 2D Array
         Scanner s = new Scanner(System.in);
         System.out.print("Enter a Nth number of array : ");
         int n = s.nextInt();
@@ -35,6 +36,7 @@ public class DiagonalSum {
                 arr[i][j]=s.nextInt();
             }
         }
+        //Creating object and calling function
         DiagonalSum d = new DiagonalSum();
         System.out.println(d.diSum(arr,n));
     }
