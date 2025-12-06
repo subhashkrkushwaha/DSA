@@ -1,11 +1,8 @@
 package Array.Medium;
 
-
-import javax.swing.plaf.SplitPaneUI;
-import java.lang.reflect.Array;
 import java.util.Arrays;
 // vvi
-//. Sort an Array of 0s, 1s, and 2s (Dutch National Flag Problem)
+//. Sort an Array of 0s, 1s, and 2s                        (Dutch National Flag Problem)
 //Input: [2, 0, 2, 1, 1, 0] → Output: [0, 0, 1, 1, 2, 2]
 // Time O(n) and space O(1)
 public class SortArray0s1s {

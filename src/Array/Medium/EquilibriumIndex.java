@@ -8,16 +8,16 @@ public class EquilibriumIndex {
         int[] arr=  {10, -10, 5, 2, 3, 0};//Output: 2 (because 1 + 3 = 2 + 2)
          int leftS=0,rightS=0,totalS=0;//,n=arr.length-1;
         for (int val : arr) {
-            totalS += val; // Step 1: total sum
+            totalS += val;                           // Step 1: total sum
         }
 
-        for (int i = 0; i < arr.length; i++) { // ✅ Fixed here
-             rightS = totalS - leftS - arr[i]; // Step 2: calculate right sum
+        for (int i = 0; i < arr.length; i++) {
+             rightS = totalS - leftS - arr[i];       // Step 2: calculate right sum
             if (leftS == rightS  && leftS != 0 ) {
                 System.out.println("Equilibrium index = " + i + " (Sum = " + leftS + ")");
                 return;
             }
-            leftS += arr[i]; // Step 3: update left sum
+            leftS += arr[i];                         // Step 3: update left sum
         }
 
         System.out.println("No equilibrium index found");

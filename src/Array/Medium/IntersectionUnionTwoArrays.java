@@ -6,12 +6,12 @@ import java.util.Set;
 //Time/space complexity O(n + m)
 public class IntersectionUnionTwoArrays {
     public static void main(String args[]){
-        int[] arr1 = {1, 2, 3, 4}, arr2 = {3, 4, 5, 6};//→ Intersection: [3, 4], Union: [1, 2, 3, 4, 5, 6]
+        int[] arr1 = {1, 2, 3, 4}, arr2 = {3, 4, 5, 6};    //→ Intersection: [3, 4], Union: [1, 2, 3, 4, 5, 6]
         int[] union  = new int[arr1.length+arr2.length];
         int[] intersection=new int[arr1.length+arr2.length];
 
         Set<Integer> s  = new HashSet<>();
-        //union
+                                                  //union
         System.out.print ("Union  ");
         for(int i=0;i<arr1.length;i++){
             s.add(arr1[i]);
@@ -20,7 +20,7 @@ public class IntersectionUnionTwoArrays {
             s.add(arr2[j]);
         }
         System.out.println(s);
-        //interSection
+                                                //interSection
         System.out.print("\nInter Section ");
         Set<Integer> a1= new HashSet<>();
         for(int val:arr1){

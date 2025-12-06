@@ -10,6 +10,9 @@ package Array.Easy;
             max = Math.max(arr[i],max);
         }
         System.out.println("First Minmum and Mixumum "+min +" "+ max);*/
+
+        //Second largest and smallest
+
         int  fmax = Integer.MIN_VALUE ,smax = Integer.MIN_VALUE,
              fmin = Integer.MAX_VALUE ,smin = Integer.MAX_VALUE,
              tlmin = Integer.MAX_VALUE ,tsmin = Integer.MAX_VALUE,

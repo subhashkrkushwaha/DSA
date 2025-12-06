@@ -195,7 +195,7 @@ public class BinaryT {
 //        preOrder(root);
 //        inorderT(root);
 //        postOrder(root);
-//        levelOrder(root);
+        levelOrder(root);
 //        System.out.println(countOfNodes(root));
 //        System.out.println(sumOfNode(root));
 //        System.out.println(heightOfT(root));

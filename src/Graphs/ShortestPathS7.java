@@ -55,7 +55,7 @@ public static void dijkstra(ArrayList<Edge>[] graph,int src,int V){
             }
         }
         PriorityQueue<Pair> pq = new PriorityQueue<>();
-        pq.add(new Pair(src,src));
+        pq.add(new Pair(src,0));
         //bfs
             while(!pq.isEmpty()){
                 Pair curr = pq.remove(); // shortest

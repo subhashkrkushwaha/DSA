@@ -38,7 +38,6 @@ public class AllPath3 {
         graph[5].add(new Edge(5, 4));
         graph[5].add(new Edge(5, 6));
     }
-
     // O(V^V)
     public static void allPath(ArrayList<Edge>[] graph,boolean[] vis,int curr,String path,int target){
         if(curr == target){
@@ -53,7 +52,6 @@ public class AllPath3 {
                 vis[curr]=false;
             }
         }
-
     }
     public static void main(String[] args) {
         int V=7;

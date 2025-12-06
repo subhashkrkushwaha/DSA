@@ -2,7 +2,6 @@ package Tree;
 
 import java.util.ArrayList;
 
-import static Tree.BST.Node.*;
 
 public class BST {
     static class Node{
@@ -69,6 +68,7 @@ public class BST {
         return root;
     }
     public static void inOderT(Node root){
+        if(root == null) return;
         inOderT(root.left);
         System.out.print(root.data+" ");
         inOderT(root.right);
@@ -108,13 +108,13 @@ public class BST {
         Node root = null;
         BST b = new BST();
         for(int i=0;i<values.length;i++){
-            root = insert(root,values[i]);
+            root = Node.insert(root,values[i]);
         }
         inOderT(root);
         System.out.println();
 //        System.out.println(searchInBST(root,143));
 //        deleteNode(root,4);//No chile 4 one chile  11 tow chile 5
 //        inOderT(root);
-        printRoot2Leaf(root,new ArrayList<Integer> ());
+//        printRoot2Leaf(root,new ArrayList<Integer> ());
     }
 }
