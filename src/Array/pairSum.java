@@ -18,6 +18,9 @@ public class pairSum {
                 }
             }
         }*/
+
+
+
         //tow pointer approach
         //log n complexity
         int start=0,end=arrs.length-1;

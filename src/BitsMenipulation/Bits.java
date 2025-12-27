@@ -6,24 +6,24 @@ public class Bits {
     public static void main(String[] args) {
         int n = 5;
         int post = 2;
-        int bitMask= 1<<post;
+        int bitMask= 1 << post;
 
         //Get Bit
-/*        if((bitMask & n) == 0 ){
-            System.out.println("Bit was zero");
-        }
-        else {
-            System.out.println("Bit was one  ");
-        }*/
+//        if((bitMask & n) == 0 ){
+//            System.out.println("Bit was zero");
+//        }
+//        else {
+//            System.out.println("Bit was one  ");
+//        }
 
         // Set Bit
 /*        int newNumber = bitMask | n;
         System.out.println(newNumber);*/
 
         //Clear Bit
-     /*   int notBitMask = ~(bitMask);
-        int newNumber = notBitMask & n;
-        System.out.println(newNumber);*/
+//        int notBitMask = ~(bitMask);
+//        int newNumber = notBitMask & n;
+//        System.out.println(newNumber);
 
         //Update Bit
         Scanner sc = new Scanner(System.in);

@@ -3,7 +3,7 @@ package Array.Easy;
 public class MoveZerosEnd {
     public static void main(String[] args) {
         int arr[]={1,0,4,0,5,6,0,5,7,9};
-        int index=0,i=0;
+        int index=0,i;
 
         for(i=0;i<arr.length;i++){
             if(arr[i] != 0){

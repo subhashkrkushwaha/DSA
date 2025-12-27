@@ -11,7 +11,7 @@ public class BasicDoublyLinkedList {
                         this.next= this.previous=null;
                     }
                 }
-             Node head= null,tail= null;
+             Node head = null,tail = null;
                 public Node InsertF(int data){
                     Node newNode = new Node(data);
                     if (head == null && tail == null){
@@ -21,7 +21,6 @@ public class BasicDoublyLinkedList {
                         head.previous= newNode;
                         newNode.next=head;
                         head = newNode;
-
                     }
                     return  head;
                 }

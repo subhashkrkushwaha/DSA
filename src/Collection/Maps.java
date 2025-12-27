@@ -1,7 +1,7 @@
 package Collection;
 
 import java.util.*;
-
+//HashMap,TreeMap,LinkedHashMap,HashTale
 public class Maps {
 
     public static void main(String[] args) {

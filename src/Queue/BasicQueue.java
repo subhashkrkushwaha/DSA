@@ -15,7 +15,7 @@ public class BasicQueue {
                   }
               }
               Node head=null;Node tail=null;
-              void push(int value){  //Insert data tail of the linklist
+              void push(int value){            //Insert data tail of the linklist
                   Node newNode = new Node(value);
                   if(head == null && tail == null){
                       head = tail = newNode;

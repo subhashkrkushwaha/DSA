@@ -28,6 +28,8 @@ public class AtoNtimes {
             }
             System.out.println();
         } */
+
+
 /*        // 1 2
          //  2
         for(int i=0;i<n;i++){
@@ -39,6 +41,7 @@ public class AtoNtimes {
             }
             System.out.println();
         } */
+
         //pyramid p..
 /*        for(int i=0;i<n;i++){
             //space n-i-1

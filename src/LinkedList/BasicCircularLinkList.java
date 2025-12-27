@@ -16,7 +16,6 @@ public class BasicCircularLinkList {
              Node  newNode = new Node(data);
              if(head == null ){
                  head = tail = newNode;
-
              }else {
                  newNode.next=head;
                  head.previous=newNode;
@@ -29,7 +28,6 @@ public class BasicCircularLinkList {
              Node  newNode = new Node(data);
              if(head == null ){
                  head = tail = newNode;
-
              }else {
                  tail.next=newNode;
                  newNode.previous=tail;

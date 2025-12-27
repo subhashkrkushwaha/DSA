@@ -14,10 +14,11 @@ public class IntersectionOf2Arr {
         int count=0;
         for(int i=0;i<arr2.length;i++){
             if( set.contains(arr2[i])){
+                System.out.print(arr2[i]+" ");
                 count++;
                 set.remove(arr2[i]);
             }
         }
-        System.out.println(count);
+      //  System.out.println(count);
     }
 }

@@ -29,7 +29,7 @@ public class BasicMath {
     }
     public boolean armstrongN(int n){
         int arm = n;
-        int a=0,c=0;
+        int a,c=0;
         while(n != 0){
             a=n%10;
             c+=a*a*a;
