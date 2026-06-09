@@ -1,4 +1,4 @@
-package Sorting;
+package sorting;
 
 public class MargeSort {
     // time complexity O(n log n)

@@ -1,4 +1,4 @@
-package Sorting;
+package sorting;
 
 // Approach: Pivot & Partition
 public class QuickSort {

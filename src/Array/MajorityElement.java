@@ -12,7 +12,7 @@ public class MajorityElement {
         int[] arr={1,2,3,3,3,1,1,1};
         int n = arr.length;
 
-        int fre=1,an=0;
+//        int fre=1,an=0;
         //Brute force O(n^2)
 /*        for(int i=0;i<n;i++){
             int freq=1;
@@ -28,9 +28,9 @@ public class MajorityElement {
         }*/
 
        //sort O(n log n)
-        Arrays.sort(arr);
-        int ans=0;
-        int frequancy=1;
+//        Arrays.sort(arr);
+//        int ans=0;
+//        int frequancy=1;
      /*   for(int i=1;i<n;i++){
             if(arr[i] == arr[i-1]){
                 frequancy++;
@@ -44,7 +44,7 @@ public class MajorityElement {
         }*/
 
         //Moore's voting Algorithm  O(n)
-/*        int frequancy =1, ans = 0;
+        int frequancy =1, ans = 0;
         for(int i=0;i< arr.length;i++){
             if(frequancy == 1){
                 ans=arr[i];
@@ -54,6 +54,6 @@ public class MajorityElement {
             }
             else {frequancy--;}
         }
-        System.out.println("Frequancy "+ans);*/
+        System.out.println("Frequancy "+ans);
     }
 }

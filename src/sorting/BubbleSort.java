@@ -1,11 +1,11 @@
-package Sorting;
+package sorting;
 
 public class BubbleSort {
-//time complexity O(n^2)
+//time complexity O(n^2) and space O(1)
     public int[] bubbleSort(int[] arr) {
         final int n = arr.length;
-        for (int i = 0; i < arr.length - 1; i++) {
-            for (int j = 0; j < arr.length - 1 - i; j++) {
+        for (int i = 0; i < n - 1; i++) {
+            for (int j = 0; j < n - 1 - i; j++) {
                 if (arr[j] > arr[j + 1]) {
                     int temp = arr[j];
                     arr[j] = arr[j + 1];
@@ -13,18 +13,19 @@ public class BubbleSort {
                 }
             }
         }
-        for(int i=0;i<arr.length;i++){
+        for(int i=0;i<n;i++){
             System.out.print(arr[i]+"->");
         }
         return arr;
     }
+
     public int[] selectionSort(int[] arr) {
         final int n = arr.length;
         int small;
-        for (int i = 0; i < arr.length - 1; i++) {
+        for (int i = 0; i < n - 1; i++) {
             int index=i;
             small=arr[i];
-            for (int j = i +1 ; j < arr.length - 1; j++) {
+            for (int j = i +1 ; j < n - 1; j++) {
                 if (small > arr[j ]) {
                     index = j;
                   small = arr[j];
@@ -34,13 +35,16 @@ public class BubbleSort {
             arr[i]=small;
             arr[index]=temap;
         }
-        for(int i=0;i<arr.length;i++){
+        for(int i=0;i<n;i++){
             System.out.print(arr[i]+"->");
         }
         return arr;
     }
-    public int[] InsertionSort(int[] arr)  {
+
+    public int[] insertionSort(int[] arr)  {
+
         for (int i = 0; i < arr.length ; i++) {
+
            int current =arr[i];
            int prev = i-1;
            while (prev >= 0 && arr[prev]>current){
@@ -61,6 +65,6 @@ public class BubbleSort {
         BubbleSort b = new BubbleSort();
 //        b.bubbleSort(arr);
 //        b.selectionSort(arr);
-        b.InsertionSort(arr);
+        b.insertionSort(arr);
     }
 }

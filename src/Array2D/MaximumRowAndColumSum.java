@@ -30,13 +30,14 @@ public class MaximumRowAndColumSum {
         int[][] arr =new int[3][3];
         int row=3,colume=3;
         Scanner s = new Scanner(System.in);
+        System.out.println("Enter the index number of rows and columns of the array : ");
         for(int i=0;i<row;i++){
             for(int j=0;j<colume;j++){
                 arr[i][j]=s.nextInt();
             }
         }
     MaximumRowAndColumSum m = new MaximumRowAndColumSum();
-        System.out.println("Maximum 2D : "+m.MaximuRow(arr,row,colume));
-        System.out.println("Minimum 2D : "+m.MaxiColumSum(arr,row,colume));
+        System.out.println("Maximum Row 2D : "+m.MaximuRow(arr,row,colume));
+        System.out.println("Maximum Colum 2D : "+m.MaxiColumSum(arr,row,colume));
     }
 }

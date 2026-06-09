@@ -9,7 +9,6 @@ public class SlidingWinMax {
         int[] nums = {3, 6, -67, 3, -5, 5, 3};
         int k = 3; // window size
         Vector<Integer> res = slidingWindowMax(nums, k);
-
         System.out.println(res);
     }
 
@@ -24,27 +23,21 @@ public class SlidingWinMax {
             }
             dq.addLast(i);
         }
-
         // Process rest of the array
         for (int i = k; i < nums.length; i++) {
             res.add(nums[dq.peekFirst()]); // front is max of previous window
-
             // Remove indices out of current window
             while (!dq.isEmpty() && dq.peekFirst() <= i - k) {
                 dq.removeFirst();
             }
-
             // Remove smaller elements (not useful anymore)
             while (!dq.isEmpty() && nums[dq.peekLast()] <= nums[i]) {
                 dq.removeLast();
             }
-
             dq.addLast(i);
         }
-
         // Add max for the last window
         res.add(nums[dq.peekFirst()]);
-
         return res;
     }
 }

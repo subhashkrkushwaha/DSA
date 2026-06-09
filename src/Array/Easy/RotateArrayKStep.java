@@ -6,7 +6,6 @@ Input: [1, 2, 3, 4, 5, 6, 7], k = 3
 Right Rotation → [5, 6, 7, 1, 2, 3, 4]
 Left Rotation → [4, 5, 6, 7, 1, 2, 3]*/
 public class RotateArrayKStep {
-
     static  void revers(int arr[],int start , int end){
         while (start<end){
             int tamp=arr[start];

@@ -21,8 +21,7 @@ public class ComputeXpowerN {
             x = 1/x;
             binForm =- binForm;
         }
-        double ans = 1;
-        while (binForm > 0){
+        double ans = 1;while (binForm > 0){
             if(binForm%2 == 1){
                 ans *= x;
             }

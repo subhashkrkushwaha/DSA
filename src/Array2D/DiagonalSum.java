@@ -31,6 +31,7 @@ public class DiagonalSum {
         int n = s.nextInt();
         int[][] arr =new int[n][n];
         int row=n,colum=n;
+        System.out.print("Enter index number of array : ");
         for(int i=0;i<row;i++){
             for(int j=0;j<colum;j++){
                 arr[i][j]=s.nextInt();

@@ -21,9 +21,6 @@ public class SubarraysWithSum {
             prifixedSum+=arr[i];
             hashMap.put(i,prifixedSum);
         }
-
-
-
         System.out.println(hashMap);
         //using brute force
 /*        for (int i = 0;i<arr.length;i++){

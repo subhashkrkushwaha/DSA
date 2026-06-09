@@ -1,4 +1,4 @@
-package Practis;
+package practis;
 
 public class bitCheck {
     public static void main(String[] args) {

@@ -4,6 +4,7 @@ import java.util.LinkedList;
 import java.util.Queue;
 
 public class BinaryT {
+
     static class Node{
         int data;
         Node left;

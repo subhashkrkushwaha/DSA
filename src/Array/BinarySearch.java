@@ -8,7 +8,7 @@ public class BinarySearch {
         while (start <= end){
 
 //            int mid=start +(end-start)/2;
-            //stop overflow conditon when adding tow interger mix value
+            //stop overflow condition when adding tow integer mix value
             int mid = start + (end - start) / 2;
 
             if(arr[mid] < target){

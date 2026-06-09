@@ -23,7 +23,7 @@ public class SearchIn2DArray {
 
     public static void main(String[] args) {
         Scanner s = new Scanner(System.in);
-        System.out.print("Enter a Nth row and colum number of array : ");
+        System.out.print("Enter a Nth row and column number of array : ");
         int r = s.nextInt();
         int c = s.nextInt();
         System.out.print("Enter a target value : ");

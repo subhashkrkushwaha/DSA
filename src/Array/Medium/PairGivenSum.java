@@ -21,6 +21,7 @@ public class PairGivenSum {
                 sum=0;
             }
         }*/
+
         HashMap<Integer,Integer> map = new HashMap<>();
         for(int i=0;i<arr.length;i++){
             exit = target-arr[i]; // the number we need to form target sum

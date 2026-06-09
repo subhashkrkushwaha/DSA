@@ -19,5 +19,6 @@ public class ReversString {
             st++;
             end--;
         }
+        System.out.println(arr);
     }
 }
