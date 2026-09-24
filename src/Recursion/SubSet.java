@@ -21,8 +21,8 @@ public class SubSet {
        //exclude            // backtracking
         ans.removeLast();
         allSubset(arr,ans,i+1);
-
     }
+
     // Return All Subset
     public static void getAllSubSet(ArrayList<Integer> arr,ArrayList<Integer> ans,int i, ArrayList<ArrayList<Integer>> all){
         if(i == arr.size()){

@@ -6,16 +6,13 @@ public class BasicLinkedList {
     static class Node {
         int data;
         Node next;
-
         Node(int data) {
             this.data = data;
             this.next = null;
         }
     }
-
     Node head = null;
     Node tail = null;
-
     // Insert at end
     public void insertAtEnd(int data) {
         Node newNode = new Node(data);
@@ -26,7 +23,6 @@ public class BasicLinkedList {
             tail = newNode;
         }
     }
-
     // Insert at beginning
     public void insertAtBeginning(int data) {
         Node newNode = new Node(data);

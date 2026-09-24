@@ -25,6 +25,7 @@ public class ReverseWords {
             reversedString += ram.charAt(i);
         }
         System.out.println("Reversed String: " + reversedString);
+
         // Step 2: Extract words from reversed string and reverse each word back
         String finalAns = "";
         int i = 0;
@@ -51,3 +52,6 @@ public class ReverseWords {
         System.out.println("Reversed Words Sentence: " + finalAns);
     }
 }
+//Out Put
+//Reversed String: eulb si yks ehT
+//Reversed Words Sentence: blue is sky The

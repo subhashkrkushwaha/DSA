@@ -56,7 +56,6 @@ public class BinaryT {
         postOrder(root.right);
         System.out.print(root.data+"->");
     }
-
     //Level Order Traversal (VVI)
     public static  void levelOrder(Node root){
         if(root == null){
@@ -87,6 +86,7 @@ public class BinaryT {
             }
         }
     }
+
     //Count Of Nodes
     public static int countOfNodes(Node root){
         if(root == null){

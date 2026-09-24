@@ -1,6 +1,9 @@
 package LinkedList;
 
+import java.util.LinkedList;
+
 public class ReverseLinkedList {
+
     static class Node {
         int data;
         Node next;

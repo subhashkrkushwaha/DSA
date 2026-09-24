@@ -1,6 +1,6 @@
 package Queue;
 
-// Not come more quantion in interView but some time will asked their implemention
+// Not come more quantion in interView but some time will asked their implementation Algorithm
 public class CircularQueue {
     int[] arr;
     int f,r;
