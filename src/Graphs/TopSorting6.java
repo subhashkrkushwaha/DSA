@@ -3,6 +3,11 @@ package Graphs;
 import java.util.ArrayList;
 import java.util.Stack;
 
+//
+//Topological Sorting apply only Directed Acyclic Graph
+//Linear ordering of vertices/node  such that for every directed edge U -> V , vertex u comes before v in the order.
+// IN topological Sorting we don't need that fixed answer we have possible answer
+// IN Graph we use topological Sorting for dependency base problem
 public class TopSorting6 {
     static class Edge{
         int src;

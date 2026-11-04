@@ -35,10 +35,20 @@ public class GraphBasic {
 
         createGraph(graph);
 
-        // Print 2's neighbour
-        for(int i=0;i<graph[2].size();i++){
-            Edge e = graph[2].get(i);
-            System.out.print(e.destination+ " ");
+        // Print 2's neighbour // single vartex neighobur print
+//        for(int i=0;i<graph[2].size();i++){
+//            Edge e = graph[2].get(i);
+//            System.out.print(e.destination+ " ");
+//        }
+        // all element vertex
+        for(int v =0;v<graph.length;v++){
+            System.out.println();
+            System.out.print("Neighbour of "+v+": ");
+            for(int i=0;i<graph[v].size();i++){{
+                   Edge e = graph[v].get(i);
+                System.out.print(e.destination+" ");
+                 }
+            }
         }
     }
 }

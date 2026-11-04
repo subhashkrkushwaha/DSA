@@ -3,7 +3,8 @@ package Graphs;
 import java.util.ArrayList;
 import java.util.*;
 
-//Dijkstra's Algorithm
+//Dijkstra's Algorithm             Apply only positive weighted graph And using BFS, We don't use normal queue that place use PriorityQueue
+// Shortest path from src to all vertices for weighted graph.
 public class ShortestPathS7 {
     static class Edge{
         int st;

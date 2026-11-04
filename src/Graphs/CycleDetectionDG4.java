@@ -27,7 +27,6 @@ public class CycleDetectionDG4 {
     public static boolean dfsCycleDetection(ArrayList<Edge>[] graph,boolean vis[],int curr,boolean stack[]  ){
         vis[curr]=true;
         stack[curr]=true;
-
         for(int i=0;i<graph[curr].size();i++){
             Edge e = graph[curr].get(i);
             if(stack[e.dis]){//cycle
