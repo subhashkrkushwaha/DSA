@@ -3,6 +3,7 @@ import java.util.ArrayList;
 import java.util.Stack;
 
 public class kossarajuAlgo11 {
+
     static class Edge{
         int st;
         int dist;
@@ -74,6 +75,7 @@ public class kossarajuAlgo11 {
             }
         }
     }
+
     public static void main(String[] args) {
         int V=5;
         ArrayList<Edge>[] graph= new ArrayList[V];

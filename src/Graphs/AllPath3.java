@@ -49,7 +49,7 @@ public class AllPath3 {
             if(!vis[e.dis] ){
                 vis[curr]=true;
                 allPath(graph,vis,e.dis,path+e.dis,target);
-                vis[curr]=false;
+                vis[curr]=false; // backtracking
             }
         }
     }

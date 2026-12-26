@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.PriorityQueue;
 
+//Dijkstra's Algorithm is Greedy Algorithm
 public class DijkstraAlgorithm {
 
     static class Edge{

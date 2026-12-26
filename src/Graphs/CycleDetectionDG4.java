@@ -29,7 +29,7 @@ public class CycleDetectionDG4 {
         stack[curr]=true;
         for(int i=0;i<graph[curr].size();i++){
             Edge e = graph[curr].get(i);
-            if(stack[e.dis]){//cycle
+            if(stack[e.dis]){//cycle  edge back
                 return true;
             } else   if(!vis[e.dis]){
                 if(dfsCycleDetection(graph,vis,e.dis,stack)){
